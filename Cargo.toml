@@ -1,0 +1,17 @@
+[package]
+name = "spoon"
+version = "0.1.0"
+edition = "2021"
+authors = ["Yujin Cho <zzoyu@hotmail.com>"]
+description = "A simple CLI tool that keeps services alive with periodic HTTP pings"
+license = "MIT"
+repository = "https://github.com/zzoyu/spoon-killer"
+categories = ["command-line-utilities"]
+
+[[bin]]
+name = "spoon"
+path = "main.rs"
+
+[dependencies]
+ureq = "2.9"
+clap = { version = "4.4", features = ["derive"] }
